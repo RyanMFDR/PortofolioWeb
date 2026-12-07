@@ -159,7 +159,7 @@ const Portfolio = () => {
                 </span>
               </h1>
               <p className="text-xl md:text-2xl text-gray-600">
-                Data Scientist & Full Stack Developer
+                iOS Engineer & Game Developer
               </p>
               <p className="text-lg text-gray-500 max-w-lg">
                 Passionate About Tech Development, Undergraduate Informatics
